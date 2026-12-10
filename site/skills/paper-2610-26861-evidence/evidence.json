@@ -22,13 +22,13 @@
   "family": "avaliacao_de_agente",
   "recommendation": "observar",
   "published": "2026-10-19",
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-10",
   "editorial_status": "indexed",
   "source_url": "https://arxiv.org/abs/2610.26861",
-  "independent_implementations": 2,
-  "total_implementations": 2,
-  "stars": 7,
-  "citations": null,
+  "independent_implementations": 4,
+  "total_implementations": 5,
+  "stars": 94,
+  "citations": 5,
   "claims": [
     {
       "claim_id": "claim-01",
