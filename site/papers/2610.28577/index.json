@@ -22,13 +22,13 @@
   "family": "cache_kv",
   "recommendation": "testar",
   "published": "2026-10-20",
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-12",
   "editorial_status": "indexed",
   "source_url": "https://arxiv.org/abs/2610.28577",
-  "independent_implementations": 2,
-  "total_implementations": 4,
-  "stars": 142,
-  "citations": null,
+  "independent_implementations": 4,
+  "total_implementations": 5,
+  "stars": 193,
+  "citations": 5,
   "claims": [
     {
       "claim_id": "claim-01",
