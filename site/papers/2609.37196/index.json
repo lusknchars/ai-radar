@@ -22,13 +22,13 @@
   "family": "seguranca_e_guardrails",
   "recommendation": "testar",
   "published": "2026-09-29",
-  "as_of": "2026-12-17",
+  "as_of": "2026-12-18",
   "editorial_status": "indexed",
   "source_url": "https://arxiv.org/abs/2609.37196",
-  "independent_implementations": 2,
-  "total_implementations": 2,
-  "stars": 3,
-  "citations": 0,
+  "independent_implementations": 3,
+  "total_implementations": 3,
+  "stars": 5,
+  "citations": 5,
   "claims": [
     {
       "claim_id": "claim-01",
