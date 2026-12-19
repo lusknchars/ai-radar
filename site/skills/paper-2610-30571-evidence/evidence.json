@@ -22,13 +22,13 @@
   "family": "agentes_de_codigo",
   "recommendation": "adotar",
   "published": "2026-10-22",
-  "as_of": "2026-12-18",
+  "as_of": "2026-12-19",
   "editorial_status": "indexed",
   "source_url": "https://arxiv.org/abs/2610.30571",
-  "independent_implementations": 1,
-  "total_implementations": 2,
-  "stars": 7,
-  "citations": null,
+  "independent_implementations": 13,
+  "total_implementations": 13,
+  "stars": 33,
+  "citations": 12,
   "claims": [
     {
       "claim_id": "claim-01",
