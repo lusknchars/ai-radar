@@ -22,13 +22,13 @@
   "family": "recuperacao_e_rag",
   "recommendation": "adotar",
   "published": "2026-10-27",
-  "as_of": "2026-12-26",
+  "as_of": "2026-12-27",
   "editorial_status": "indexed",
   "source_url": "https://arxiv.org/abs/2610.37364",
-  "independent_implementations": 2,
-  "total_implementations": 2,
-  "stars": 1,
-  "citations": null,
+  "independent_implementations": 4,
+  "total_implementations": 5,
+  "stars": 8,
+  "citations": 23,
   "claims": [
     {
       "claim_id": "claim-01",
